@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="344" viewBox="0 0 1080 344" font-family="DejaVu Sans, sans-serif" fill="#eef5ff">
+<title>niri-hints · Mod + O → 8 → Firefox on monitor 3</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+g[class]{animation:8s infinite both}
+g.hints{animation-name:h}g.start{animation-name:a}g.end{animation-name:b}g.pick{animation-name:p}g.old{animation-name:o}g.key{animation-name:k}
+}
+@keyframes h{0%,15%,68%,100%{opacity:0}20%,64%{opacity:1}}
+@keyframes a{0%,49%,99%,100%{opacity:1}52%,96%{opacity:0}}
+@keyframes b{0%,50%,99%,100%{opacity:0}53%,96%{opacity:1}}
+@keyframes p{0%,50%,68%,100%{opacity:0}52%,64%{opacity:1}}
+@keyframes o{0%,49%{opacity:1}51%,100%{opacity:0}}
+@keyframes k{0%,12%,33%,100%{opacity:0}15%,29%{opacity:1}}
+</style>
+<rect x="0" y="0" width="1080" height="344" rx="20" fill="#0c1220" stroke="none" stroke-width="3"/>
+<text x="28" y="45" font-size="29" fill="#65ecd2" font-weight="600">niri-hints</text>
+<rect x="680" y="14" width="126" height="42" rx="8" fill="#24344b" stroke="none" stroke-width="3"/>
+<text x="696" y="42" font-size="21" fill="#fff" font-weight="600">Mod + O</text>
+<g class="key" opacity="0">
+<rect x="680" y="14" width="126" height="42" rx="8" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<text x="696" y="42" font-size="21" fill="#101929" font-weight="600">Mod + O</text>
+</g>
+<rect x="850" y="14" width="48" height="42" rx="8" fill="#24344b" stroke="none" stroke-width="3"/>
+<text x="866" y="42" font-size="21" fill="#fff" font-weight="600">8</text>
+<g class="end" opacity="1">
+<rect x="850" y="14" width="48" height="42" rx="8" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<text x="866" y="42" font-size="21" fill="#101929" font-weight="600">8</text>
+</g>
+<text x="815" y="43" font-size="24" fill="#eff6ff" font-weight="600">→</text>
+<text x="908" y="43" font-size="24" fill="#eff6ff" font-weight="600">→</text>
+<text x="946" y="42" font-size="22" fill="#eff6ff" font-weight="600">Firefox</text>
+<rect x="168" y="271" width="44" height="31" rx="8" fill="#33445d" stroke="none" stroke-width="3"/>
+<rect x="126" y="300" width="128" height="7" rx="3" fill="#506480" stroke="none" stroke-width="3"/>
+<rect x="24" y="76" width="332" height="205" rx="13" fill="#19263c" stroke="#364860" stroke-width="3"/>
+<rect x="36" y="88" width="308" height="181" rx="8" fill="#101a2b" stroke="none" stroke-width="3"/>
+<rect x="36" y="88" width="308" height="34" rx="8" fill="#304361" stroke="none" stroke-width="3"/>
+<text x="50" y="112" font-size="18" fill="#eff6ff" font-weight="600">Terminal</text>
+<rect x="53" y="141" width="122" height="7" rx="3" fill="#81a5cc" stroke="none" stroke-width="3"/>
+<rect x="71" y="161" width="204" height="7" rx="3" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<rect x="89" y="181" width="151" height="7" rx="3" fill="#baa4fe" stroke="none" stroke-width="3"/>
+<rect x="53" y="201" width="78" height="7" rx="3" fill="#81a5cc" stroke="none" stroke-width="3"/>
+<rect x="71" y="221" width="180" height="7" rx="3" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<rect x="89" y="241" width="102" height="7" rx="3" fill="#baa4fe" stroke="none" stroke-width="3"/>
+<g class="hints" opacity="1">
+<rect x="30" y="82" width="320" height="193" rx="8" fill="#0d1629ed" stroke="none" stroke-width="3"/>
+<rect x="70" y="104" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="81" y="131" font-size="22" fill="#65ecd2" font-weight="600">1</text>
+<text x="128" y="131" font-size="23" fill="#eff6ff" font-weight="600">Terminal</text>
+<g class="old" opacity="0">
+<rect x="58" y="98" width="264" height="50" rx="9" fill="none" stroke="#ff616d" stroke-width="3"/>
+</g>
+<rect x="70" y="160" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="81" y="187" font-size="22" fill="#65ecd2" font-weight="600">2</text>
+<text x="128" y="187" font-size="23" fill="#eff6ff" font-weight="600">Files</text>
+<rect x="70" y="216" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="81" y="243" font-size="22" fill="#65ecd2" font-weight="600">3</text>
+<text x="128" y="243" font-size="23" fill="#eff6ff" font-weight="600">Notes</text>
+</g>
+<g class="start" opacity="0">
+<rect x="24" y="76" width="332" height="205" rx="13" fill="none" stroke="#65ecd2" stroke-width="3"/>
+</g>
+<text x="136" y="332" font-size="16" fill="#a5bbd6" font-weight="600">MONITOR 1</text>
+<rect x="518" y="271" width="44" height="31" rx="8" fill="#33445d" stroke="none" stroke-width="3"/>
+<rect x="476" y="300" width="128" height="7" rx="3" fill="#506480" stroke="none" stroke-width="3"/>
+<rect x="374" y="76" width="332" height="205" rx="13" fill="#19263c" stroke="#364860" stroke-width="3"/>
+<rect x="386" y="88" width="308" height="181" rx="8" fill="#101a2b" stroke="none" stroke-width="3"/>
+<rect x="386" y="88" width="308" height="34" rx="8" fill="#304361" stroke="none" stroke-width="3"/>
+<text x="400" y="112" font-size="18" fill="#eff6ff" font-weight="600">Editor</text>
+<rect x="403" y="141" width="122" height="7" rx="3" fill="#81a5cc" stroke="none" stroke-width="3"/>
+<rect x="421" y="161" width="204" height="7" rx="3" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<rect x="439" y="181" width="151" height="7" rx="3" fill="#baa4fe" stroke="none" stroke-width="3"/>
+<rect x="403" y="201" width="78" height="7" rx="3" fill="#81a5cc" stroke="none" stroke-width="3"/>
+<rect x="421" y="221" width="180" height="7" rx="3" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<rect x="439" y="241" width="102" height="7" rx="3" fill="#baa4fe" stroke="none" stroke-width="3"/>
+<g class="hints" opacity="1">
+<rect x="380" y="82" width="320" height="193" rx="8" fill="#0d1629ed" stroke="none" stroke-width="3"/>
+<rect x="420" y="104" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="431" y="131" font-size="22" fill="#65ecd2" font-weight="600">4</text>
+<text x="478" y="131" font-size="23" fill="#eff6ff" font-weight="600">Editor</text>
+<rect x="420" y="160" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="431" y="187" font-size="22" fill="#65ecd2" font-weight="600">5</text>
+<text x="478" y="187" font-size="23" fill="#eff6ff" font-weight="600">Git</text>
+<rect x="420" y="216" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="431" y="243" font-size="22" fill="#65ecd2" font-weight="600">6</text>
+<text x="478" y="243" font-size="23" fill="#eff6ff" font-weight="600">Music</text>
+</g>
+<text x="486" y="332" font-size="16" fill="#a5bbd6" font-weight="600">MONITOR 2</text>
+<rect x="868" y="271" width="44" height="31" rx="8" fill="#33445d" stroke="none" stroke-width="3"/>
+<rect x="826" y="300" width="128" height="7" rx="3" fill="#506480" stroke="none" stroke-width="3"/>
+<rect x="724" y="76" width="332" height="205" rx="13" fill="#19263c" stroke="#364860" stroke-width="3"/>
+<rect x="736" y="88" width="308" height="181" rx="8" fill="#101a2b" stroke="none" stroke-width="3"/>
+<rect x="736" y="88" width="308" height="34" rx="8" fill="#304361" stroke="none" stroke-width="3"/>
+<text x="750" y="112" font-size="18" fill="#eff6ff" font-weight="600">Mail</text>
+<rect x="753" y="141" width="122" height="7" rx="3" fill="#81a5cc" stroke="none" stroke-width="3"/>
+<rect x="771" y="161" width="204" height="7" rx="3" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<rect x="789" y="181" width="151" height="7" rx="3" fill="#baa4fe" stroke="none" stroke-width="3"/>
+<rect x="753" y="201" width="78" height="7" rx="3" fill="#81a5cc" stroke="none" stroke-width="3"/>
+<rect x="771" y="221" width="180" height="7" rx="3" fill="#65ecd2" stroke="none" stroke-width="3"/>
+<rect x="789" y="241" width="102" height="7" rx="3" fill="#baa4fe" stroke="none" stroke-width="3"/>
+<g class="end" opacity="1">
+<rect x="736" y="88" width="308" height="181" rx="8" fill="#101a2b" stroke="none" stroke-width="3"/>
+<rect x="736" y="88" width="308" height="34" rx="8" fill="#304361" stroke="none" stroke-width="3"/>
+<text x="750" y="112" font-size="18" fill="#eff6ff" font-weight="600">Firefox</text>
+<rect x="750" y="136" width="280" height="29" rx="8" fill="#374f72" stroke="none" stroke-width="3"/>
+<rect x="763" y="148" width="113" height="5" rx="8" fill="#90afd4" stroke="none" stroke-width="3"/>
+<rect x="750" y="178" width="86" height="75" rx="8" fill="#ff986a" stroke="none" stroke-width="3"/>
+<rect x="847" y="178" width="86" height="75" rx="8" fill="#ac91fc" stroke="none" stroke-width="3"/>
+<rect x="944" y="178" width="86" height="75" rx="8" fill="#62d5c6" stroke="none" stroke-width="3"/>
+</g>
+<g class="hints" opacity="1">
+<rect x="730" y="82" width="320" height="193" rx="8" fill="#0d1629ed" stroke="none" stroke-width="3"/>
+<rect x="770" y="104" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="781" y="131" font-size="22" fill="#65ecd2" font-weight="600">7</text>
+<text x="828" y="131" font-size="23" fill="#eff6ff" font-weight="600">Mail</text>
+<rect x="770" y="160" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="781" y="187" font-size="22" fill="#65ecd2" font-weight="600">8</text>
+<text x="828" y="187" font-size="23" fill="#eff6ff" font-weight="600">Firefox</text>
+<g class="pick" opacity="1">
+<rect x="758" y="154" width="264" height="50" rx="9" fill="none" stroke="#ff616d" stroke-width="3"/>
+</g>
+<rect x="770" y="216" width="38" height="38" rx="8" fill="#304969" stroke="none" stroke-width="3"/>
+<text x="781" y="243" font-size="22" fill="#65ecd2" font-weight="600">9</text>
+<text x="828" y="243" font-size="23" fill="#eff6ff" font-weight="600">Chat</text>
+</g>
+<g class="end" opacity="1">
+<rect x="724" y="76" width="332" height="205" rx="13" fill="none" stroke="#65ecd2" stroke-width="3"/>
+</g>
+<text x="836" y="332" font-size="16" fill="#a5bbd6" font-weight="600">MONITOR 3</text></svg>
