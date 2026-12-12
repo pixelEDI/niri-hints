@@ -69,6 +69,3 @@ niri-hints displays numbered lists on each monitor while preserving niri's nativ
 
 The niri [IPC](https://github.com/niri-wm/niri/wiki/IPC) currently does not expose the zoomed-out window coordinates, so hints are displayed in lists instead of directly on window previews.
 
-## License
-
-MIT

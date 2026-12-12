@@ -3,7 +3,7 @@ name = "niri-hints"
 version = "0.1.0"
 edition = "2024"
 description = "Keyboard-driven window selection with numbered hints across workspaces and monitors for the niri Wayland compositor."
-license = "MIT"
+license = "GPL-3.0-only"
 
 [dependencies]
 gtk = { package = "gtk4", version = "0.10" }
