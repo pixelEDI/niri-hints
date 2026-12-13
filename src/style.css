@@ -1,0 +1,26 @@
+.transparent-window {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+
+.hint-row {
+    color: #eef2f8;
+    background-color: rgba(16, 42, 86, 0.88);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.hint-help {
+    color: #aab4c4;
+    background-color: transparent;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.hint-current {
+    border: 2px solid #ff4545;
+    padding: 3px 8px;
+}

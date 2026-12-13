@@ -1,6 +1,6 @@
 [package]
 name = "niri-hints"
-version = "0.1.0"
+version = "0.1.2"
 edition = "2024"
 description = "Keyboard-driven window selection with numbered hints across workspaces and monitors for the niri Wayland compositor."
 license = "GPL-3.0-only"
